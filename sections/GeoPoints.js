@@ -193,9 +193,9 @@ const styles = StyleSheet.create({
     sectionTitle: {
         color: '#006432',
         fontWeight: 'bold',
-        fontSize: 20,
+        fontSize: 24,
         textAlign: 'center',
-        lineHeight: 22,
+        lineHeight: 28,
     },
 
     mapContainer: {

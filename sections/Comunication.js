@@ -17,12 +17,13 @@ export default function Comunication() {
 
                             <View style={styles.cardContent}>
                                 <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 8 }}>
-                                    <Phone size={16} color="#000000" />
-                                    <Text style={styles.cardText}><Text style={{ fontWeight: 'bold' }}>Telefone:</Text> (34) 3271-8293</Text>
+                                    <Phone size={16} color="#006432" />
+                                    <Text style={styles.cardText}>(34) 3271-8293</Text>
                                 </View>
+
                                 <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 8 }}>
-                                    <Mail size={16} color="#000000" />
-                                    <Text style={styles.cardText}><Text style={{ fontWeight: 'bold' }}>Email:</Text> meioambiente@ituiutaba.mg.gov.br</Text>
+                                    <Mail size={16} color="#006432" />
+                                    <Text style={styles.cardText}>meioambiente@ituiutaba.mg.gov.br</Text>
                                 </View>
                             </View>
                         </View>
@@ -43,63 +44,85 @@ const styles = StyleSheet.create({
     sectionTitle: {
         color: '#006432',
         fontWeight: 'bold',
-        fontSize: 20,
+        fontSize: 24,
         textAlign: 'center',
-        lineHeight: 22,
+        lineHeight: 28,
     },
 
     sectionContent: {
-        gap: 48,
-    },
-
-    infoBox: {
         gap: 24,
     },
 
+    infoBox: {
+        backgroundColor: '#FFFFFF',
+        gap: 18,
+        padding: 20,
+        borderRadius: 20,
+        borderWidth: 1,
+        borderColor: '#E1F0EB',
+        boxShadow: '0px 4px 8px 4px rgba(0, 100, 50, 0.15)',
+    },
+
     infoBoxTitleContainer: {
+        backgroundColor: '#F0FAF5',
         flexDirection: 'row',
         alignItems: 'center',
-        gap: 8,
+        gap: 12,
+        padding: 12,
+        borderRadius: 12,
+        borderLeftWidth: 4,
+        borderLeftColor: '#006432',
     },
 
     infoBoxTitle: {
+        color: '#006432',
+        flex: 1,
         fontWeight: 'bold',
         fontSize: 18,
+        lineHeight: 24,
     },
 
     infoBoxContent: {
         gap: 16,
+        paddingHorizontal: 4,
     },
 
     infoBoxText: {
+        color: '#000000',
         fontSize: 16,
         textAlign: 'justify',
-        lineHeight: 22,
+        lineHeight: 24,
     },
 
     card: {
-        backgroundColor: '#C8FFE1',
+        backgroundColor: '#E6F5EB',
         flexDirection: 'column',
         alignItems: 'center',
         gap: 24,
-        padding: 16,
+        padding: 20,
         borderRadius: 16,
         borderWidth: 2,
-        borderColor: '#006432',
+        borderColor: '#4CAF50',
+        boxShadow: '0px 4px 8px 0px rgba(0, 100, 50, 0.15)',
     },
 
     cardTitle: {
+        color: '#006432',
         fontWeight: 'bold',
         fontSize: 18,
         textAlign: 'center',
-        lineHeight: 22,
+        lineHeight: 24,
     },
 
     cardContent: {
-        gap: 8,
+        gap: 12,
+        width: '100%',
     },
 
     cardText: {
+        color: '#000000',
         fontSize: 16,
+        textAlign: 'center',
+        lineHeight: 22,
     },
 });

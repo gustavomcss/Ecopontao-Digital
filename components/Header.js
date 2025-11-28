@@ -13,7 +13,7 @@ export default function Header() {
 
 const styles = StyleSheet.create({
     header: {
-        backgroundColor: '#FFFFFF',
+        backgroundColor: '#F0FAF5',
         flexDirection: 'row',
         justifyContent: 'flex-start',
         alignItems: 'center',

@@ -43,7 +43,7 @@ export default function App() {
 
 const styles = StyleSheet.create({
     appView: {
-        backgroundColor: '#FFFFFF',
+        backgroundColor: '#F0FAF5',
         flex: 1,
     },
 

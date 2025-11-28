@@ -40,7 +40,7 @@ export default function Orientations() {
                     <View style={styles.infoBoxContent}>
                         <View style={styles.infoBoxList}>
                             {disposal.map((item, index) => (
-                                <Text key={index} style={styles.infoBoxText}>• {item}</Text>
+                                <Text key={index} style={styles.infoBoxItem}>• {item}</Text>
                             ))}
                         </View>
 
@@ -67,7 +67,6 @@ export default function Orientations() {
                                         videoId={videoId}
                                         play={playing}
                                         onChangeState={onStateChange}
-                                        style={{ paddingBottom: 16 }}
                                         height={'100%'}
                                     />
                                 </View>
@@ -116,61 +115,99 @@ const styles = StyleSheet.create({
     sectionTitle: {
         color: '#006432',
         fontWeight: 'bold',
-        fontSize: 20,
+        fontSize: 24,
         textAlign: 'center',
-        lineHeight: 22,
+        lineHeight: 28,
     },
 
     sectionContent: {
-        gap: 48,
-    },
-
-    infoBox: {
         gap: 24,
     },
 
+    infoBox: {
+        backgroundColor: '#FFFFFF',
+        gap: 18,
+        padding: 20,
+        borderRadius: 20,
+        borderWidth: 1,
+        borderColor: '#E1F0EB',
+        boxShadow: '0px 4px 8px 4px rgba(0, 100, 50, 0.15)'
+    },
+
     infoBoxTitleContainer: {
+        backgroundColor: '#F0FAF5',
         flexDirection: 'row',
         alignItems: 'center',
-        gap: 8,
+        gap: 12,
+        padding: 12,
+        borderRadius: 12,
+        borderLeftWidth: 4,
+        borderLeftColor: '#006432',
     },
 
     infoBoxTitle: {
+        color: '#006432',
+        flex: 1,
         fontWeight: 'bold',
         fontSize: 18,
+        lineHeight: 24,
     },
 
     infoBoxContent: {
         gap: 16,
+        paddingHorizontal: 4,
     },
 
     infoBoxText: {
+        color: '#000000',
+        fontSize: 16,
+        textAlign: 'justify',
+        lineHeight: 24,
+    },
+
+    infoBoxList: {
+        backgroundColor: '#F5FAFA',
+        gap: 8,
+        padding: 16,
+        marginHorizontal: -4,
+        borderRadius: 12,
+        borderLeftWidth: 2,
+        borderLeftColor: '#4BAF50',
+    },
+
+    infoBoxItem: {
+        color: '#000000',
         fontSize: 16,
         textAlign: 'justify',
         lineHeight: 22,
     },
 
-    infoBoxList: {
-        gap: 8,
-    },
-
     infoBoxVideo: {
+        alignItems: 'center',
         gap: 16,
     },
 
     videoContainer: {
         backgroundColor: 'red',
-        height: 192,
+        maxHeight: 288,
         width: '100%',
-        borderRadius: 12,
+        maxWidth: 512,
+        aspectRatio: 16 / 9,
         overflow: 'hidden',
+        borderRadius: 16,
+        boxShadow: '0px 4px 8px 0px rgba(0, 0, 0, 0.25)',
     },
 
     specialBoxContent: {
-        backgroundColor: '#C8FFE1',
-        padding: 16,
-        borderRadius: 16,
+        backgroundColor: '#FFFAE6',
+        paddingVertical: 16,
+        paddingHorizontal: 16,
+        marginHorizontal: -4,
+        borderRadius: 12,
         borderWidth: 2,
-        borderColor: '#006432',
+        borderColor: '#FFA528',
+        borderLeftWidth: 4,
+        borderLeftColor: '#F57D00',
+        boxShadow: '0px 2px 4px 0px rgba(245, 125, 0, 0.15)'
     },
 });

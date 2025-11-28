@@ -1,7 +1,12 @@
 {
-    "expo": {
-        "name": "Ecopontao-Digital",
-        "slug": "Ecopontao-Digital",
-        "version": "1.0.0"
+  "expo": {
+    "name": "Ecopontao-Digital",
+    "slug": "Ecopontao-Digital",
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "0f84a7cd-f20a-454e-b070-8e13c5bed1d6"
+      }
     }
+  }
 }

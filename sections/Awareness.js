@@ -20,7 +20,7 @@ export default function Awareness() {
                     <View style={styles.infoBoxContent}>
                         <View style={styles.infoBoxList}>
                             {education.map((item, index) => (
-                                <Text key={index} style={styles.infoBoxText}>• {item}</Text>
+                                <Text key={index} style={styles.infoBoxItem}>• {item}</Text>
                             ))}
                         </View>
 
@@ -46,7 +46,9 @@ export default function Awareness() {
 
                     <View style={styles.infoBoxContent}>
                         <Text style={styles.infoBoxText}><Text style={{ fontWeight: 'bold' }}>1. Melhoria da qualidade de vida:</Text> Bairros com descarte irregular sofrem com mau cheiro, entulho nas ruas e riscos de doenças. Com Ecopontos acessíveis, a comunidade fica mais limpa, segura e agradável.</Text>
+
                         <Text style={styles.infoBoxText}><Text style={{ fontWeight: 'bold' }}>2. Facilidade e economia:</Text> A população tem um local próprio, gratuito (na maioria das cidades) e organizado para levar: Pequenos volumes de entulho, móveis, eletrodomésticos, recicláveis. Isso evita gastos com serviços particulares e dá uma alternativa prática ao cidadão.</Text>
+
                         <Text style={styles.infoBoxText}><Text style={{ fontWeight: 'bold' }}>3. Valorização dos bairros:</Text> Áreas com menos lixo jogado nas ruas ficam mais bonitas e ganham valorização imobiliária, além de atrair mais cuidado e investimentos públicos.</Text>
                     </View>
                 </View>
@@ -65,41 +67,70 @@ const styles = StyleSheet.create({
     sectionTitle: {
         color: '#006432',
         fontWeight: 'bold',
-        fontSize: 20,
+        fontSize: 24,
         textAlign: 'center',
-        lineHeight: 22,
+        lineHeight: 28,
     },
 
     sectionContent: {
-        gap: 48,
-    },
-
-    infoBox: {
         gap: 24,
     },
 
+    infoBox: {
+        backgroundColor: '#FFFFFF',
+        gap: 18,
+        padding: 20,
+        borderRadius: 20,
+        borderWidth: 1,
+        borderColor: '#E1F0EB',
+        boxShadow: '0px 4px 8px 4px rgba(0, 100, 50, 0.15)'
+    },
+
     infoBoxTitleContainer: {
+        backgroundColor: '#F0FAF5',
         flexDirection: 'row',
         alignItems: 'center',
-        gap: 8,
+        gap: 12,
+        padding: 12,
+        borderRadius: 12,
+        borderLeftWidth: 4,
+        borderLeftColor: '#006432',
     },
 
     infoBoxTitle: {
+        color: '#006432',
+        flex: 1,
         fontWeight: 'bold',
         fontSize: 18,
+        lineHeight: 24,
     },
 
     infoBoxContent: {
         gap: 16,
+        paddingHorizontal: 4,
     },
 
     infoBoxText: {
+        color: '#000000',
         fontSize: 16,
         textAlign: 'justify',
-        lineHeight: 22,
+        lineHeight: 24,
     },
 
     infoBoxList: {
+        backgroundColor: '#F5FAFA',
         gap: 8,
+        padding: 16,
+        marginHorizontal: -4,
+        borderRadius: 12,
+        borderLeftWidth: 2,
+        borderLeftColor: '#4BAF50',
+    },
+
+    infoBoxItem: {
+        color: '#000000',
+        fontSize: 16,
+        lineHeight: 22,
+        textAlign: 'justify',
     },
 });
